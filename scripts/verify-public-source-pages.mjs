@@ -20,6 +20,10 @@ test("the channel's experiment has a canonical HTML page linked from Log8", asyn
   assert.match(page, /김덕환/);
   assert.match(page, /https:\/\/www\.youtube\.com\/@ai\.howduck/);
   assert.match(page, /https:\/\/www\.youtube\.com\/watch\?v=w0ucWL4mFTc/);
+  assert.ok(
+    page.includes('href="https://www.youtube.com/shorts/Y0K4VEqB80E"'),
+    "missing the caller-ID follow-up video link"
+  );
   assert.match(home, /href="\/ai-how-duck\//);
 });
 
