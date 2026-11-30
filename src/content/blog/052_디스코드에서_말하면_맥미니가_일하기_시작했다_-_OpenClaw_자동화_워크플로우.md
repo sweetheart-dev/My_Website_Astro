@@ -165,7 +165,7 @@ OpenClaw는 그 의도를 **세션**, **도구 호출**, **파일 작업**으로
 예를 들어 저장소를 살펴보는 요청이 들어오면, 내부적으로는 대략 이런 종류의 작업이 일어난다.
 
 ```bash
-git clone https://github.com/IISweetHeartII/My_Website_Astro.git ~/.openclaw/projects/IISweetHeartII/My_Website_Astro
+git clone https://github.com/sweetheart-dev/My_Website_Astro.git ~/.openclaw/projects/IISweetHeartII/My_Website_Astro
 find . -maxdepth 2
 cat package.json
 cat astro.config.mjs

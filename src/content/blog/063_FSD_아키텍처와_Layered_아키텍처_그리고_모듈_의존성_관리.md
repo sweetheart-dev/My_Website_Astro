@@ -43,7 +43,7 @@ tags:
 
 발표 자료를 그대로 쓰면 너무 휘발된다. 그래서 FSD, Layered, 모듈 의존성 관리, 그리고 실제 프로젝트 리팩토링 이야기를 전부 이 세 키워드로 다시 묶어서 남긴다. 폴더 구조는 겉모양이고, 컨벤션과 도구가 없으면 아키텍처는 금방 무너진다.
 
-내 두 프로젝트 [D-Link](https://github.com/IISweetHeartII)와 [Omechu v2](https://github.com/IISweetHeartII/Omechu-v2)는 둘 다 FSD다. 그중 Omechu는 처음엔 FSD가 아니었고, 마이그레이션 과정에서 우리 팀이 공식 FSD를 그대로 따르지 않고 **레이어를 두 개 버린** 결정을 했다. 그 이야기를 중심으로 쓴다.
+내 두 프로젝트 [D-Link](https://d-link.vercel.app/)와 [Omechu v2](https://omechu.log8.kr/)는 둘 다 FSD다. 그중 Omechu는 처음엔 FSD가 아니었고, 마이그레이션 과정에서 우리 팀이 공식 FSD를 그대로 따르지 않고 **레이어를 두 개 버린** 결정을 했다. 그 이야기를 중심으로 쓴다.
 
 ![Layered 빌딩과 FSD 도시 구획을 대비한 일러스트](/images/blogs/063/063_00_thumbnail.png)
 

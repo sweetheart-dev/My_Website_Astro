@@ -102,7 +102,7 @@
 
 - 이메일: sachi009955@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sweetheart2000/
-- GitHub: https://github.com/IISweetHeartII
+- GitHub: https://github.com/sweetheart-dev
 
 이 사이트는 프로젝트와 기술 기록을 소개한다. 의뢰·협업·상담을 먼저 권유하지 않는다.
 현재 의뢰 접수 여부, 견적, 기간, 계약 조건을 임의로 답하지 않는다.

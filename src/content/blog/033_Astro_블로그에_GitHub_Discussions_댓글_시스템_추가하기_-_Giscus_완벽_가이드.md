@@ -93,7 +93,7 @@ Giscus 사용을 위해 Public으로 전환이 필요합니다.
 **C. Giscus 설정**
 
 1. [giscus.app](https://giscus.app) 방문
-2. 저장소 정보 입력: `IISweetHeartII/My_Website_Astro`
+2. 저장소 정보 입력: `sweetheart-dev/My_Website_Astro`
 3. Discussion 카테고리: "Comments" 선택
 4. 생성된 설정 정보를 컴포넌트에 적용
 
@@ -102,7 +102,7 @@ Giscus 사용을 위해 Public으로 전환이 필요합니다.
 현재 `GiscusComments.astro`에서 다음 값들이 임시로 설정되어 있습니다:
 
 ```javascript
-const REPO = "IISweetHeartII/My_Website_Astro";
+const REPO = "sweetheart-dev/My_Website_Astro";
 const REPO_ID = "R_kgDONWYVrA"; // ⚠️ 실제 값 필요
 const CATEGORY = "Comments";
 const CATEGORY_ID = "DIC_kwDONWYVrM4CkkXa"; // ⚠️ 실제 값 필요

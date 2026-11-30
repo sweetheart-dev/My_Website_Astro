@@ -7,7 +7,7 @@ export const SITE_KEYWORDS =
 export const SITE_URL = "https://log8.kr";
 
 // Author Information
-export const AUTHOR_GITHUB = "https://github.com/IISweetHeartII";
+export const AUTHOR_GITHUB = "https://github.com/sweetheart-dev";
 export const AUTHOR_LINKEDIN = "https://www.linkedin.com/in/sweetheart2000/";
 export const AUTHOR_EMAIL = "sachi009955@gmail.com";
 

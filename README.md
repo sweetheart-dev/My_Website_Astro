@@ -1,6 +1,6 @@
 # Obsidian Blogger
 
-[![CI](https://github.com/IISweetHeartII/My_Website_Astro/actions/workflows/ci.yml/badge.svg)](https://github.com/IISweetHeartII/My_Website_Astro/actions/workflows/ci.yml)
+[![CI](https://github.com/sweetheart-dev/My_Website_Astro/actions/workflows/ci.yml/badge.svg)](https://github.com/sweetheart-dev/My_Website_Astro/actions/workflows/ci.yml)
 [![Cloudflare Pages](https://img.shields.io/badge/Cloudflare-Pages-F38020?logo=cloudflare&logoColor=white)](https://log8.kr)
 [![Made with Astro](https://img.shields.io/badge/Astro-5.16.x-BC52EE.svg?logo=astro&logoColor=white)](https://astro.build)
 [![Bun](https://img.shields.io/badge/Bun-1.x-F9F1E1?logo=bun&logoColor=black)](https://bun.sh)
@@ -25,7 +25,7 @@ AI 챗봇이 방문자에게 블로그 주인에 대해 답변해줍니다.
 ### 1. 클론 & 설치
 
 ```bash
-git clone https://github.com/IISweetHeartII/My_Website_Astro.git
+git clone https://github.com/sweetheart-dev/My_Website_Astro.git
 cd My_Website_Astro
 bun install
 ```

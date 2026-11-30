@@ -205,6 +205,6 @@ bun run build
 
 문제가 발생하거나 질문이 있으시면:
 
-1. [GitHub Issues](https://github.com/IISweetHeartII/My_Website_Astro/issues)에서 기존 이슈 확인
+1. [GitHub Issues](https://github.com/sweetheart-dev/My_Website_Astro/issues)에서 기존 이슈 확인
 2. 새로운 이슈 생성하여 문제 보고
-3. [Discussions](https://github.com/IISweetHeartII/My_Website_Astro/discussions)에서 커뮤니티와 소통
+3. [Discussions](https://github.com/sweetheart-dev/My_Website_Astro/discussions)에서 커뮤니티와 소통
