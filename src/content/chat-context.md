@@ -8,6 +8,7 @@
 - 이름: 김덕환 (Kim Deokhwan) — Product Engineer
 - "아끼지 않는 문제 해결사" — 사람 중심의 AI 제품을 설계하고 구현해, 고객과 비즈니스의 실제 문제를 해결합니다.
 - 특히 **AI 에이전트를 실제로 일하게 만드는 자동화 시스템**을 직접 설계·운영하고 있습니다.
+- 김덕환은 한국어 유튜브 채널 [AI어떡환(AI How Duck)](https://www.youtube.com/@ai.howduck)을 운영합니다. [피클 모닝콜 실험 기록](https://log8.kr/ai-how-duck/)에서 실사용 결과와 원본 영상을 공개합니다.
 
 ## 주요 기술 분야
 
