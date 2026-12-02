@@ -25,6 +25,12 @@ test("the channel's experiment has a canonical HTML page linked from Log8", asyn
     "missing the caller-ID follow-up video link"
   );
   assert.match(home, /href="\/ai-how-duck\//);
+  assert.ok(
+    /<a\b[^>]*href="https:\/\/www\.youtube\.com\/watch\?v=w0ucWL4mFTc"[^>]*>\s*피클 모닝콜 원본 영상\s*<\/a>/.test(
+      home
+    ),
+    "missing the direct Pickle experiment video link on the home page"
+  );
 });
 
 test("the Korean profile has its live canonical URL and links the author's public work", async () => {
